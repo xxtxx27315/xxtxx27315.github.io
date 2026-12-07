@@ -1,0 +1,100 @@
+/* ドラゴンダンジョン 公式サポートサイト（濃紺と金。外部のフォント・解析・広告なし） */
+:root {
+  --navy: #0b1430;
+  --navy-2: #121e44;
+  --navy-3: #1a2a5c;
+  --gold: #ffd75e;
+  --gold-soft: #e6d6a8;
+  --gold-line: rgba(255, 215, 94, 0.55);
+  --text: #f3ecd8;
+  --muted: #c8bfa6;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: radial-gradient(ellipse at top, #1b2c63 0%, var(--navy) 55%, #060b1c 100%) fixed;
+  color: var(--text);
+  font-family: "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", "Yu Gothic", "Meiryo", sans-serif;
+  font-size: 16px;
+  line-height: 1.8;
+}
+a { color: var(--gold); }
+a:hover { color: #fff1b8; }
+.wrap { max-width: 760px; margin: 0 auto; padding: 0 16px; }
+header.site {
+  border-bottom: 1px solid var(--gold-line);
+  background: rgba(6, 11, 28, 0.6);
+}
+header.site .wrap { display: flex; align-items: center; gap: 12px; padding-top: 10px; padding-bottom: 10px; }
+header.site img { width: 44px; height: 44px; border-radius: 10px; border: 1px solid var(--gold-line); }
+header.site .name { color: var(--gold); font-weight: 700; font-size: 18px; text-decoration: none; letter-spacing: 0.05em; }
+nav.menu { border-bottom: 1px solid var(--gold-line); background: rgba(18, 30, 68, 0.75); }
+nav.menu ul { list-style: none; margin: 0 auto; padding: 0 8px; max-width: 760px; display: flex; flex-wrap: wrap; justify-content: center; }
+nav.menu a { display: block; padding: 12px 12px; color: var(--gold-soft); text-decoration: none; font-size: 15px; }
+nav.menu a[aria-current="page"] { color: var(--gold); border-bottom: 2px solid var(--gold); }
+.hero { text-align: center; padding: 28px 0 8px; }
+.hero img.logo { width: min(100%, 560px); height: auto; }
+.hero p { color: var(--gold-soft); margin: 4px 0 0; }
+h1 {
+  color: var(--gold); text-align: center; font-size: 26px; margin: 28px 0 6px; letter-spacing: 0.06em;
+  text-shadow: 0 2px 0 #3a2304;
+}
+.updated { text-align: center; color: var(--muted); font-size: 14px; margin: 0 0 16px; }
+.card {
+  background: linear-gradient(180deg, var(--navy-3) 0%, var(--navy-2) 100%);
+  border: 2px solid var(--gold-line);
+  border-radius: 14px;
+  box-shadow: 0 0 0 1px #3a2a08 inset, 0 6px 18px rgba(0, 0, 0, 0.35);
+  padding: 18px 20px;
+  margin: 18px 0;
+}
+.card h2 {
+  color: var(--gold); font-size: 19px; margin: 0 0 10px; padding-bottom: 8px;
+  border-bottom: 1px solid var(--gold-line);
+}
+.card p { margin: 8px 0; }
+.lead { color: var(--gold-soft); }
+.links { list-style: none; padding: 0; margin: 0; display: grid; gap: 10px; }
+.links a {
+  display: block; padding: 14px 16px; border: 1px solid var(--gold-line); border-radius: 10px;
+  background: rgba(6, 11, 28, 0.45); text-decoration: none; color: var(--text);
+}
+.links a strong { color: var(--gold); display: block; font-size: 17px; }
+.links a span { color: var(--muted); font-size: 14px; }
+.notice {
+  border: 1px dashed var(--gold); border-radius: 10px; padding: 12px 14px; color: var(--gold-soft);
+  background: rgba(255, 215, 94, 0.06);
+}
+.mail {
+  display: inline-block; margin: 6px 0; padding: 12px 18px; border-radius: 10px;
+  border: 2px solid var(--gold); color: var(--gold); text-decoration: none; font-weight: 700; word-break: break-all;
+}
+dl.info { display: grid; grid-template-columns: max-content 1fr; gap: 6px 16px; margin: 0; }
+dl.info dt { color: var(--gold-soft); }
+dl.info dd { margin: 0; }
+dl.staff dt { color: var(--gold-soft); font-size: 14px; }
+dl.staff dd { margin: 0 0 10px; color: var(--gold); font-size: 18px; font-weight: 700; }
+ul.toc { padding-left: 1.2em; }
+ul.toc span { display: block; color: var(--muted); font-size: 14px; }
+pre.license {
+  white-space: pre-wrap; word-break: break-word; font-family: ui-monospace, Menlo, Consolas, monospace;
+  font-size: 12.5px; line-height: 1.55; color: #e9e2cf; background: rgba(4, 8, 20, 0.6);
+  border: 1px solid rgba(255, 215, 94, 0.25); border-radius: 8px; padding: 12px; max-height: 480px; overflow: auto;
+}
+footer.site { border-top: 1px solid var(--gold-line); margin-top: 28px; padding: 18px 0 28px; text-align: center; color: var(--muted); font-size: 14px; }
+@media (max-width: 480px) {
+  body { font-size: 15px; }
+  h1 { font-size: 22px; }
+  .card { padding: 14px 14px; }
+  nav.menu a { padding: 10px 8px; font-size: 14px; }
+  dl.info { grid-template-columns: 1fr; }
+}
+/* 2026-12-06：暁グループゲーム共通のサイト（トップとゲームごとのフォルダ） */
+header.site .studio { margin-left: auto; color: var(--muted); font-size: 13px; text-decoration: none; }
+.studio h1 { margin-top: 12px; }
+.links.games a { display: grid; grid-template-columns: 56px 1fr; column-gap: 14px; align-items: center; }
+.links.games img { width: 56px; height: 56px; border-radius: 12px; border: 1px solid var(--gold-line); grid-row: span 2; }
+.card h3 { color: var(--gold-soft); font-size: 16px; margin: 14px 0 4px; }
+.card ol, .card ul { padding-left: 1.4em; }
+.card ul.links { padding-left: 0; }
